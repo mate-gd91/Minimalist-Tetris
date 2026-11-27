@@ -1,1 +1,0 @@
-tryclear block doesnt work, i think it works with an older  and wrong version of move_bits,   by i would like to get it to wrotk with a more correct version
